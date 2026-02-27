@@ -1,5 +1,4 @@
 visual_regression/current/
 visual_regression/diff/
 node_modules/
-.DS_Store
-mochawesome-report/
+
